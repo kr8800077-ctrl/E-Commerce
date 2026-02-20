@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link rel="icon" type="png" href="./image/icon.png">
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Playwrite+CA:wght@100..400&family=Tagesschrift&display=swap');
+    *{
+        padding: 0px;
+        margin: 0px;
+        font-family: "Tagesschrift", system-ui;
+        font-weight: 400;
+       font-style: normal;
+    }
+    body{
+      position: relative;
+      background: url(./image/login\ image.jpg);
+      background-repeat: no-repeat;
+      background-position: right top;
+      background-color: rgb(248, 240, 237);
+      background-size: 650px 700px;
+      width: 50%;
+    }
+    nav{
+            background-color:  rgb(255, 249, 246);
+           box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+           position: fixed;
+           width: 100%;
+           height: 60px;
+           padding: 10px;
+
+    }
+    
+ 
+ .content{
+        display: none;
+        position: absolute;
+        padding: 15px;
+    }
+.dropdown:hover .content{
+    display: block;
+}
+.dropdown:hover{
+    color: gainsboro;
+}
+.dropdown a:hover{
+    color: gainsboro;
+}
+.dropdown i:hover{
+    color: gainsboro;
+}
+.dropdown{
+    color: sienna;
+    display: inline-block;
+   padding-left: 60px;
+   margin-left: 60px;
+}
+.dropdown a,i{
+    color: sienna;
+    padding-left: 10px;
+}
+
+.content{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(240, 237, 237);
+    border-radius: 20px;
+    cursor: pointer;
+    text-align: center;
+}
+.content, a:hover  {
+     color: sienna;     
+}
+
+.content .lin{
+    padding: 10px;
+}
+.lin{
+    padding: 5px;
+}
+
+
+h1{
+    color:sienna;
+    margin-top: 10px;
+    padding-left: 90px;
+}
+ #text1{
+    border: none;
+    border-bottom: 2px solid sienna;
+
+ }
+#text2{
+    border: none;
+    border-bottom: 2px solid sienna;
+}
+#text3{
+    border: none;
+    border-bottom: 2px solid sienna;
+}
+form{
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+    display: inline-block;
+    padding: 50px;
+    border-radius: 10px;
+    background-color: rgb(255, 225, 212);
+
+}
+form h1{
+    padding-left: 10px;
+}
+form label, input{
+    padding-top: 10px;
+}
+label{
+    display: inline-block;
+    margin-top: 10px;
+}
+#login{
+    margin-left: 70px;
+    margin-top: 25px;
+    height: 40px;
+    width: 60px;
+    background-color: rgb(248, 151, 106) ;
+    border: none;
+    border-radius: 10px;
+   box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+}
+#back{
+    margin-left: 30px;
+    margin-top: 10px;
+    height: 40px;
+    width: 60px;
+    background-color: rgb(248, 151, 106) ;
+    border: none;
+    border-radius: 10px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+}
+ .lol{
+    padding-top: 150px;
+    padding-left: 100px;
+   
+ }
+
+
+ 
+</style>
+<body>
+    <nav>
+     <h1 style="display: inline-block;">E-COMMERCE</h1>
+
+     <div class="dropdown"><a href="./ecommerce project.html" target="_blank" style="text-decoration: none;">Home</a>
+        </div>
+
+    <div class="dropdown"> Page <i class="fa-solid fa-angle-down"></i>
+        <div class="content">
+            <a class="lin" href="./About us .html"  style="text-decoration: none; color:black;"> About Us</a>
+            <a  class="lin" href="./contact.html" style="text-decoration: none; color:black;"> Contact</a>
+            <a  class="lin" href="./FAQ.html " style="text-decoration: none; color:black;">FAQ</a>
+        </div>
+        
+    </div>
+     <div class="dropdown"> shop  <i class="fa-solid fa-angle-down"></i>
+        <div class="content">
+            <a  class="lin" href="./category.html"  style="text-decoration: none; color:black;">Categories</a>
+        </div>
+        
+    </div>
+    <div class="dropdown"> Blog <i class="fa-solid fa-angle-down"></i>
+        <div class="content">
+           <a  class="lin" href="./blog.html"  style="text-decoration: none; color:black;">Blog</a>
+
+        </div>
+        
+    </div>
+   
+
+    <div class="dropdown">  
+       <a href="./login .html"><i class="fa-solid fa-circle-user"></i></a>
+     <a href="./Cart.html"> <i class="fa-solid fa-cart-shopping"></i></a>
+    </div>
+
+</nav>
+ 
+
+<div class="lol">
+        <form >
+          <h1>LOGIN PAGE</h1>
+          <label for="">Name</label><br>
+          <input id="text1" type="text" placeholder="enter a name" maxlength="20" style="background-color:  rgb(255, 225, 212) ;"><br>
+          <label for="">E-mail</label><br>
+          <input id="text2" type="text" placeholder="enter a mail-id" maxlength="20" style="background-color:  rgb(255, 225, 212) ;"><br>
+          <label for="">Password</label><br>
+          <input id="text3" type="password" placeholder="Password" maxlength="20"  style="background-color:  rgb(255, 225, 212) ;"> 
+           <span id="toggle" style="cursor:pointer;"></span> <br>
+          <button id="login" onclick="validation()">Submit</button> 
+          <button id="back" ><a href="./ecommerce project.html" target="_blank" style="text-decoration: none ; color: black;"  >Back</a></button>
+        </form>
+        
+    </div>
+
+</body>
+
+
+<script>
+      
+    function validation(){
+        var n1 = document.getElementById("text1").value;
+        var n2 = document.getElementById("text2").value;
+        var n3 = document.getElementById("text3").value;
+
+
+         alpha=/^[A-Za-z]+$/
+         number=/^([0-9]{5,})+$/
+         email=/^[a-zA-Z0-9+_.-]+@[a-zA-Z0-9.-]+$/
+         pass=/^(?=.[A-Z])(?=.[a-z])(?=.[0-9])(?=.[!@#$%^&*]).+$/
+
+        if(n1==""){alert("enter the name");}
+         else if(!alpha.test(n1)){alert("use only alphabets");}
+        
+        if(n2==""){alert("enter the email");}
+         else if(!email.test(n2)){alert("use only correct email");}
+
+        if(n3==""){alert("enter the password");}
+         if(!pass.test(n3)){alert("create strong password");}
+         else{alert("success");}
+
+
+
+
+
+    }
+
+
+</script>
+
+
+
+
+</html>

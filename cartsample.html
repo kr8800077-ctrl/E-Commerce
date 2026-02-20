@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+            .product {
+      border: 1px solid #ccc;
+      padding: 10px;
+      width: 200px;
+      margin: 10px;
+      text-align: center;
+    }
+    img {
+      width: 150px;
+      height: 120px;
+    }
+    </style>
+</head>
+<body>
+
+    <h2>Product List</h2>
+
+
+<div style="display: flex;"  id="productList">
+
+
+</div>
+
+
+   
+
+    <script>
+
+let products = [
+  {
+    id: 101,
+    name: "Mobile Phone",
+    image: "download.jpg",
+    price: 15000
+  },
+  {
+    id: 102,
+    name: "Laptop",
+    image: "download.jpg",
+    price: 55000
+  },
+  {
+    id: 103,
+    name: "Headphones",
+    image: "download.jpg",
+    price: 2000
+  },
+  {
+    id: 101,
+    name: "Mobile Phone",
+    image: "download.jpg",
+    price: 15000
+  },
+  {
+    id: 102,
+    name: "Laptop",
+    image: "download.jpg",
+    price: 55000
+  },
+  {
+    id: 103,
+    name: "Headphones",
+    image: "download.jpg",
+    price: 2000
+  }
+];
+
+let productList = document.getElementById("productList");
+
+products.forEach(product => {
+  let div = document.createElement("div");
+  div.className = "product";
+
+  div.innerHTML = `
+    <p><strong>ID:</strong> ${product.id}</p>
+    <p><strong>Name:</strong> ${product.name}</p>
+    <img src="${product.image}" alt="${product.name}">
+    <p><strong>Price:</strong> ₹${product.price}</p>
+  `;
+
+  productList.appendChild(div);
+});
+
+
+    </script>
+    
+</body>
+</html>

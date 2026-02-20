@@ -1,0 +1,160 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+CA:wght@100..400&family=Tagesschrift&display=swap');
+
+   *{
+        padding: 0px;
+        margin: 0px;
+          font-family: "Tagesschrift", system-ui;
+        font-weight: 400;
+       font-style: normal;
+       
+    }
+   body{
+      position: relative;
+    }
+    nav{
+            background-color: rgb(255, 249, 246);
+           box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+           position: fixed;
+           width: 100%;
+           height: 60px;
+           padding: 10px;
+           z-index: 3;
+
+    }
+ 
+    
+    input{
+        padding: 5px;
+        margin-left: 10px;
+    }
+    button{
+        padding: 5px;
+        margin-left: 20px;
+    }
+    .image1{
+        position: relative;
+        height: 100%;
+        width: 100%;
+        border-radius:10px;
+        margin-left: 0px;
+        padding-top: 30px;
+    }
+   
+   
+   .flow{
+      box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+    padding-left: 40px;
+    margin-top: 50px;
+    border-radius: 10px;
+    height: 200px;
+    width: 350px ;
+   }
+   .flow:hover{
+       opacity: 0.7;
+   }
+   .content{
+         padding-top: 40px;
+         color: black;
+         text-align: center;
+         font-style: italic;
+   }
+ #new{
+    padding-top: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 40px
+ }
+
+ .container{
+    display: grid;
+    column-gap: 20px;
+    row-gap: 20px;
+    grid-template-columns: auto auto auto;
+
+ }
+ 
+input{
+   border-color: rgb(139, 0, 0);
+}
+.int{
+   color: sienna;
+   text-transform: uppercase;
+   text-align: center;
+}
+
+img{
+   position: relative;
+   height: 600px;
+   width: 100%;
+   cursor: pointer;
+   /* z-index: 1; */
+}
+.hub {
+   position: absolute;
+   top: 2100px;
+   left: 100px;
+   /* z-index: 2; */
+}
+.get{
+   position: absolute;
+   top: 200px;
+}
+h4{
+   padding-top: 40px;
+}
+.csl{
+   display: inline;
+   padding-top: 80px;
+   height: 250px;
+   width: 400px ;
+   border-radius: 10px;
+}
+.bulk{
+   display: grid;
+   column-gap: 10px;
+    row-gap: 20px;
+    grid-template-columns: auto auto auto;
+}
+pre{
+   text-align: center;
+   padding-top: 20px;
+   color: sienna;
+}
+.mar{
+   padding-top: 20px;
+   text-align: center;
+}
+.footer{
+   margin-top: 150px;
+   height: 200px;
+   width: 100%;
+   background-color: rgb(5, 5, 5);
+}
+h3{
+   color: white;
+   padding-top: 30px;
+   padding-left: 100px;
+}
+.pre{
+   text-align: left;
+   padding-left: 100px;
+   color: gainsboro;
+}
+.email{
+   display: inline-block;
+   
+}
+.bra{
+   padding-left: 90px;
+}
+.centered{
+  margin:  auto;
+}
+.we{
+   display: grid; 
+   grid-template-columns: auto auto auto auto;
+}
+p{
+   text-align: center;
+}
